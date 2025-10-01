@@ -1,0 +1,205 @@
+    ul{
+    text-align: right;
+}
+
+
+.menu {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    max-width: 2000px;
+    margin: auto;
+    background-color: rgba(21, 13, 17, 0.338);
+  text-align: left;
+
+    
+}
+
+ 
+
+.menu li a{
+    text-decoration: none;
+    color: rgb(255, 229, 248);
+    padding: 20px;
+    display: block;
+    text-align: right;
+    font-family: "Unbounded", sans-serif;
+    transition: 0.5s;
+}
+
+
+.menu ul{
+    text-align: left;
+     
+}
+
+.menu li{
+display: inline-block;
+text-align: center;
+ 
+}
+
+.menu .navbar ul li a:hover{
+    color: rgba(197, 80, 143, 0.701);
+}
+
+
+
+
+
+.header{
+    background-image: url(67b302c47ed367003483190f_Otter\ AI\ Review.png);
+box-shadow: -5px 36px 33px -3px rgba(196, 162, 255, 0.39);
+-webkit-box-shadow: -5px 36px 33px -3px rgba(93, 51, 120, 0.39);
+-moz-box-shadow: -5px 36px 33px -3px rgba(125, 72, 142, 0.39);
+
+background-position: center center;
+     background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 80vh;
+     width: 89%;
+     padding: 0%;
+     margin: auto;
+     height: 46vh;
+
+  
+}
+
+
+
+
+body{
+
+background: #742378;
+background: linear-gradient(328deg, rgba(116, 35, 120, 1) 0%, rgba(59, 9, 121, 1) 35%, rgba(216, 173, 255, 1) 100%);
+background-repeat: no-repeat;
+background-size: cover;
+width: 100%;
+height: auto;
+}
+
+
+
+.diver{
+
+
+  font-family: 'TuFuentePreferida', sans-serif;
+
+    font-size: 10px;
+   
+ text-align: left;
+ text-indent: 89px;
+margin-top: 15px; 
+
+
+ width: 89%;
+ 
+
+  min-height: 300px; /* Ajustá según tu contenido */
+  height: auto;
+  padding: 1rem;
+  box-sizing: border-box;
+  
+
+    
+    
+     padding: 0%;
+     margin: auto;
+
+  
+    
+    
+     margin: auto;
+
+     background-color: rgba(87, 46, 146, 0.911);
+}
+
+
+
+.contenedor2{
+display: grid;
+grid-template-areas: "carruse text";
+
+
+  gap: 15px; 
+     width: 89%;
+     padding: 0%;
+     margin: auto;
+     height: 10%;
+
+margin-top: 0px;
+
+}
+
+
+.contenedor{
+
+
+ min-height: 270vh;
+     width: 89%;
+     padding: 0%;
+     margin: auto;
+     height: 46vh;
+background-color: rgba(150, 120, 186, 0.66);
+margin-top: 15px;
+}
+
+table {
+    border-collapse: collapse;
+  
+  }
+  th, td {
+    border: 7px solid #d3c4f9;
+    color: #ffffff;
+    padding: 8px;
+    text-align: left;
+  }
+  th {
+    background-color: #d5cbff;
+  }
+
+
+
+.ule{
+display: inline-block;
+text-align: left;
+ }
+
+
+
+.lil {
+  list-style-position: inside;
+  color: #ebc0ff;
+  font-size: 15px;
+}
+
+
+
+.conten{
+
+display: grid;
+grid-template-areas: "divv divvv divvvv";
+margin: 0;
+width: 20px;
+height: 80px;
+gap: 20px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer{
+
+background-color: #000000; padding: 20px; text-align: center; font-style: italic;
+
+}
